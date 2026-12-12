@@ -2,7 +2,7 @@
 
 # discordchangedsomething
 
-> **CANARY** • Host: `1.0.1419` • Updated: `Fri, 11 Dec 2026 10:24:53 GMT`
+> **CANARY** • Host: `1.0.1424` • Updated: `Sat, 12 Dec 2026 03:36:44 GMT`
 
 </div>
 
@@ -29,7 +29,7 @@
 | `spellcheck` | `1` |
 | `sysimg` | `1` |
 | `utils` | `3` |
-| `voice` | `2` |
+| `voice` | `1` |
 | `zstd` | `1` |
 
 ### 🌸 Branches
