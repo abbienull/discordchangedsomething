@@ -2,7 +2,7 @@
 
 # discordchangedsomething
 
-> **CANARY** • Host: `1.0.1441` • Updated: `Sun, 20 Dec 2026 19:44:09 GMT`
+> **CANARY** • Host: `1.0.1441` • Updated: `Mon, 21 Dec 2026 17:47:59 GMT`
 
 </div>
 
@@ -28,7 +28,7 @@
 | `rpc` | `1` |
 | `spellcheck` | `1` |
 | `sysimg` | `1` |
-| `utils` | `5` |
+| `utils` | `6` |
 | `voice` | `2` |
 | `zstd` | `1` |
 
